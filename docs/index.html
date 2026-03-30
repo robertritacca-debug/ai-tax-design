@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Tax Design — Experiments Hub</title>
+  <meta name="description" content="Collaborative AI × tax experiments. Add yours at our Wednesday lunch & learn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a222d;
+      --border: #2d3a4a;
+      --text: #e8eef4;
+      --muted: #8fa3b8;
+      --accent: #3d9cf5;
+      --accent-dim: #2563a8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "DM Sans", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 56rem; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.5rem;
+    }
+    .lede {
+      color: var(--muted);
+      font-size: 1.125rem;
+      max-width: 40rem;
+      margin: 0;
+    }
+    .pill {
+      display: inline-block;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin: 2.5rem 0 1rem;
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      transition: border-color 0.15s ease;
+    }
+    .card:hover { border-color: var(--accent-dim); }
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .card.add {
+      border-style: dashed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 8rem;
+    }
+    .card.add a { font-weight: 600; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    code { font-family: "JetBrains Mono", monospace; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="pill">Public experiments hub</span>
+      <h1>AI Tax Design</h1>
+      <p class="lede">
+        A shared home for <strong>AI × tax</strong> experiments. We grow this together—especially at our
+        <strong>Wednesday lunch &amp; learn</strong>, where you can show what you tried and add it here for others to build on.
+      </p>
+    </header>
+
+    <section aria-labelledby="contrib-heading">
+      <h2 id="contrib-heading">Contribute</h2>
+      <p class="lede" style="font-size: 1rem;">
+        Add a folder under <code>experiments/</code> in the repo, drop in a <code>README.md</code>, then link it below (or open a PR).
+        Full steps: see
+        <a href="https://github.com/robertritacca-debug/ai-tax-design/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="exp-heading">
+      <h2 id="exp-heading">Experiments</h2>
+      <div class="grid">
+        <!-- Copy a card block for each new experiment; link to the folder on GitHub -->
+        <article class="card">
+          <h3><a href="https://github.com/robertritacca-debug/ai-tax-design/tree/main/experiments">Experiments folder</a></h3>
+          <p>Start here: add your project as a subfolder with a README describing what you built.</p>
+        </article>
+        <article class="card add">
+          <a href="https://github.com/robertritacca-debug/ai-tax-design">Add your experiment on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Repository:
+        <a href="https://github.com/robertritacca-debug/ai-tax-design">github.com/robertritacca-debug/ai-tax-design</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
